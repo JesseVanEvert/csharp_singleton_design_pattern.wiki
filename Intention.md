@@ -1,0 +1,1 @@
+The Singleton Design Pattern is a structural pattern used to ensure that a class has only one instance and provides a global point of access to that instance. This pattern is commonly used in situations where you need a single, shared resource throughout an entire application.
